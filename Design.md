@@ -8,7 +8,8 @@ For each university we decided to list the student body size, whether the school
 
 ## UML Diagram
 Our models conform to this UML design. The following diagram was created using YUML with the simple design schema as stated above. 
-![College DB UML](https://collegedbdata.s3.amazonaws.com/collegedb_uml.png)
+
+![College DB UML](https://collegedbdata.s3.amazonaws.com/collegedb_uml.png =300x)
 
 # RESTful API
 ## API Design
