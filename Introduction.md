@@ -4,6 +4,8 @@ When students decide what college they want to attend, they look for different a
 
 # What are the **use cases**?
 
+Here are some scenarios that highlight how our website can help other users.
+
 Suppose Amy, a high school senior is figuring out what college she wants to enroll in the next year. She is from North Carolina and only wants to enroll in public schools in that state because as an in state North Carolina resident she would not have pay as much money as she would for a public school in another state and is more likely to receive financial aid in her state's public schools. Traversing through our website, she looks up the schools in North Carolina through all the public schools in North Carolina and checks if they are public. She is interested in studying Engineering so after looking through the public schools in North Carolina she checks which of them offer her desired degree.
 
 David, a student athlete from Rhode Island at the top of hi8s baseball team received a full scholarship to any school he gets accepted to. Because of his scholarship, cost will not be a problem but his main concern is location. He wants to find a school that is not a place too far from home so his family will be within reach but also not too close to the point where most of his time will revolve around home. He goes through the website and looks for schools that are in the northeast region so he can find schools that fit the right location.
