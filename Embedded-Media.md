@@ -1,4 +1,3 @@
-Embedded Media
 
 ## Background Image
 
