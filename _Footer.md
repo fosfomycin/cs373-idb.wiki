@@ -1,1 +1,1 @@
-© College DB 2017
+© 2017 College DB
