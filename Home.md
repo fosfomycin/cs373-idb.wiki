@@ -27,6 +27,6 @@ My name is Faisal and I am a senior studying Computer Science at UT Austin. I li
 Back-end  
 I'm Sean and I am a Junior Computer Science major at the University of Texas at Austin. In my free time I like to hang out with friends, go swimming, and study the Bible.
 
-### Nabil Ahmed
+### Ahmed Al Nabil
 Back-end  
 My name is Ahmed and I'm a sophomore studying computer science with a business certificate. Some of my interests include dancing, drawing, and going on adventures.
