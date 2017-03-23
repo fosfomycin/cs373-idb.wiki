@@ -4,7 +4,7 @@ On the backend, CollegeDB uses Flask, a python based web framework. It also uses
 
 This file starts the CollegeDB web application and currently has  a function to route “/“ to our index.html page making sure that the visitors of collegedb.me are
 
-# app.models.py
+# app/models.py
 
 This file contains the Models that are going to be used in the SQLAlchemy database. It contains four main models:
 
