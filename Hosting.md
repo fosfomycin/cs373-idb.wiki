@@ -53,7 +53,7 @@ Next, we need to deploy our application to the web. First, you need to download 
 gcloud app deploy
 ```
 
-This will deploy and start your code in about ~5 minutes. Then, once it is done you can view your website by going to YOUR-PROJECT-ID.appspot.com or by doing  
+This will deploy and start your web application in about ~5 minutes. Then, once it is done you can view your website by going to YOUR-PROJECT-ID.appspot.com or by doing  
 ```
 gcloud app browse
 ```
