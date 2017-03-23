@@ -4,7 +4,7 @@ When students decide what college they want to attend, they look for different a
 
 # What are the **use cases**?
 
-Here are some scenarios that highlight how our website can help other users.
+Here are some scenarios that highlight how [collegedb.me](http://www.collegedb.me/#/) can help other users.
 
 Suppose Amy, a high school senior is figuring out what college she wants to enroll in the next year. She is from North Carolina and only wants to enroll in public schools in that state because as an in state North Carolina resident she would not have pay as much money as she would for a public school in another state and is more likely to receive financial aid in her state's public schools. Traversing through our website, she looks up the schools in North Carolina through all the public schools in North Carolina and checks if they are public. She is interested in studying Engineering so after looking through the public schools in North Carolina she checks which of them offer her desired degree.
 
