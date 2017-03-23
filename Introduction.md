@@ -1,6 +1,6 @@
 # What is the problem?
 
-When students decide what college they want to attend, they look for different aspects of colleges to see if its the right fit for them such as location, price, degrees offered, etc. Our website [CollegeDB.me](CollegeDB.me) tracks down the statistics of these colleges and their respective degrees around the United States to help students decide which school is the right fit for them. Information such as tuition, size, degree information, etc is separated into different sites but our website consolidates them together so the user will have an easier time traversing through the information.
+When students decide what college they want to attend, they look for different aspects of colleges to see if its the right fit for them such as location, price, degrees offered, etc. Our website [collegedb.me](http://www.collegedb.me/#/) tracks down the statistics of these colleges and their respective degrees around the United States to help students decide which school is the right fit for them. Information such as tuition, size, degree information, etc is separated into different sites but our website consolidates them together so the user will have an easier time traversing through the information.
 
 # What are the **use cases**?
 
