@@ -19,8 +19,9 @@ For a python application, you must have three important files:
 **app.py** Your main python code where the main function is  
 **app.yaml** The config file to run an App Engine server    
 **requirements.txt** A list of modules that the App Engine server will download and install
-```
+
 An example **app.yaml** would look like this  
+```
 runtime: python  
 env: flex  
 entrypoint: gunicorn -b :$PORT app:app`  
