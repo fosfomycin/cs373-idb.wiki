@@ -19,30 +19,41 @@ For a python application, you must have three important files:
 **app.py** Your main python code where the main function is  
 **app.yaml** The config file to run an App Engine server    
 **requirements.txt** A list of modules that the App Engine server will download and install
-
+```
 An example **app.yaml** would look like this  
-`runtime: python`  
-`env: flex`  
-`entrypoint: gunicorn -b :$PORT app:app`  
+runtime: python  
+env: flex  
+entrypoint: gunicorn -b :$PORT app:app`  
 
-`runtime_config:`  
-     `python_version: 3`
-
+runtime_config: 
+    python_version: 3
+```
 An example **requirements.txt** might look like this
-`Flask==0.12`  
-`Flask-SQLAlchemy==2.1`  
-`gunicorn==19.6.0`  
-`PyMySQL==0.7.10`  
-`psycopg2==2.6.2`  
-
+```
+Flask==0.12
+Flask-SQLAlchemy==2.1
+gunicorn==19.6.0
+PyMySQL==0.7.10
+psycopg2==2.6.2
+```
 The next step obviously is to push your code. Click on the drop down menu again, and click on **Development**. In the Development board, click on **Repositories**. Create a new repo and make it a local Git repo.  
 
 To push existing code, follow these terminal commands  
-`gcloud init && git config credential.helper gcloud.sh`  
-`git remote add google \`
-  `https://source.developers.google.com/p/YOUR-PROJECT-ID/r/YOUR-REPO-NAME`  
-`git push --all google`  
-
+```
+gcloud init && git config credential.helper gcloud.sh  
+git remote add google \
+  https://source.developers.google.com/p/YOUR-PROJECT-ID/r/YOUR-REPO-NAME
+git push --all google
+```
 Now, click on the **Source Code** tab to see all your source code that you recently pushed. 
 
-Next, we need to deploy our application to the web. First, you need to download the [GCP SDK](https://cloud.google.com/sdk/). This will allow you to run GCP command lines from your terminal. Once you downloaded the GCP SDK and installed it
+Next, we need to deploy our application to the web. First, you need to download the [GCP SDK](https://cloud.google.com/sdk/). This will allow you to run GCP commands from your terminal. Once you downloaded the GCP SDK and installed it, in the root directory of your project repo, run  
+```
+gcloud app deploy
+```
+
+This will deploy and start your code in about ~5 minutes. Then, once it is done you can view your website by going to YOUR-PROJECT-ID.appspot.com or by doing  
+```
+gcloud app browse
+```
+to go directly to your web application
