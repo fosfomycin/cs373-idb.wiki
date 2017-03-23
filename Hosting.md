@@ -1,7 +1,7 @@
 # Google Cloud Platform
 
-For the hosting of our web application, we went with [Google Cloud Platform](https://cloud.google.com/) (GCP)
-We went with GCP because we were impressed by the guest speakers from Google that came to UT and gave a presentation over the GCP. The other option was Amazon Web Services, but we found GCP to be easier and we had a $100 coupon to start of with.
+For the hosting of our web application, we went with [Google Cloud Platform](https://cloud.google.com/) (GCP).
+We went with GCP because we were impressed by the guest speakers from Google that came to UT and gave a presentation over GCP. The other option was Amazon Web Services, but we found GCP to be easier and we had a $100 coupon to start of with.
 
 # Google App Engine vs Google Compute
 
