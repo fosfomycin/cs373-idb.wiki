@@ -56,4 +56,5 @@ This will deploy and start your code in about ~5 minutes. Then, once it is done 
 ```
 gcloud app browse
 ```
-to go directly to your web application
+to go directly to your web application.  
+And that's it!
