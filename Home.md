@@ -16,7 +16,7 @@ Front-end
 Hi, I'm Jin. I am a senior at UT Austin. I like to learn foreign & programming languages.
 
 ### Ben Nguyen
-Front-end  
+Full Stack Developer
 I'm Ben, I am a junior and will hopefully graduate Fall 2017. I enjoy playing Rocket League and reading awful fanfiction.
 
 ### Faisal Aldilaijan
