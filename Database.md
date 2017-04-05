@@ -1,4 +1,4 @@
-# Models in Databases
+# Models
 
 Our website uses a database that utilizes 4 models that are linked to each other in various ways as described below: University, State, Degree and DegreeUniversities
 
@@ -53,3 +53,9 @@ degree = relationship("Degree", back_populates = "universities")
 university = relationship("University", back_populates = "degrees")
 ```
 This is creating a degree field in the DegreeUniversities model that back populates the universities field that we made in the Degree Model. The university field in this model back populates the degrees field that we made in the University model.
+
+#Database
+
+For our database we use a Postgres database. This database is open-source and useful for many types of applications. We access the database through various tools such as python, pgadmin, and the psql CLI. 
+
+We have two main databases in usage for the live website. One of the databases is the main database which hold all the data that we have collected from the various API sources that we used for our data. Then we have a test database which we created during the second phase because of the new need to be able to actually run the unit tests. It was actually difficult to create this second database because we did not know how to decouple the models from the main database and actually create the tables in the test database. Eventually we found that we could use just the metadata in the SQLAlchemy engine and this would allow us to make changes and do operations on the secondary database. After we had this completed it was very easy to use multiple databases in our application.
