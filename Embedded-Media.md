@@ -7,7 +7,15 @@
 
 ## Dynamic Pages
 
-[collegedb.me](http://www.collegedb.me/#/) utilizes a carousel of 5 slides through bootstrap which displays a different slide every 5 seconds. The corousel is displayed over the background image in the home page, welcoming the users who visit the website. The slides displayed in the website, a couple which are shown below, all relate to a college setting such as a classroom, a stack of books, students taking notes, etc.
+[collegedb.me](http://www.collegedb.me/#/) utilizes a carousel of 5 slides through bootstrap which displays a different slide every 5 seconds which is implemented in the search.html file in the partials folder using the following code:
+
+    <script>
+        $('.carousel').carousel({
+            interval: 3000 //changes the speed
+        })
+    </script>
+
+The corousel is displayed over the background image in the home page, welcoming the users who visit the website. The slides displayed in the website, a couple which are shown below, all relate to a college setting such as a classroom, a stack of books, students taking notes, etc.
 
 ![SlideOne](https://github.com/JinwookKim/cs373-idb/blob/dev-front/app/static/img/slide1.jpg) 
 ![SlideTwo](https://github.com/JinwookKim/cs373-idb/blob/dev-front/app/static/img/slide2.jpg)
