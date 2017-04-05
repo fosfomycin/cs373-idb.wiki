@@ -1,9 +1,9 @@
 
 ## Background Image
 
-[collegedb.me](http://www.collegedb.me/#/) and all of its pages incorporate the main background image below of a standard university which highlights the purpose of the website.
+[collegedb.me](http://www.collegedb.me/#/) and all of its pages incorporate the main background image below of a group of graduating students throwing their caps up in the air in celebration, highlighting the theme of the website.
 
-![Background Image](https://github.com/JinwookKim/cs373-idb/blob/master/app/static/img/bg.jpg)
+![Background Image]https://github.com/JinwookKim/cs373-idb/blob/dev-front/app/static/img/bg.jpg)
 
 ## State Logo
 
