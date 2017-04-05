@@ -53,7 +53,7 @@ The markup for embedding the map in an iframe is very simple
 
 In AngularJS, ```{{map}}``` means grabbing the ```$scope.map``` variable in the controller class. In the controller class, we set the variable equal to 
 ```
-map = "https://www.google.com/maps/embed/v1/place?key=AIzaSyAA3kVukykkAMpTnVPdV4cnM-C0c4NqitE  &q="+ results["name"].replace('&', '');
+map = "https://www.google.com/maps/embed/v1/place?key=AIzaSyAA3kVukykkAMpTnVPdV4cnM-C0c4NqitE&q="+ results["name"].replace('&', '');
 $scope.map = $sce.trustAsResourceUrl(map);
 ```
 
