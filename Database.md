@@ -9,14 +9,14 @@ The University model contains information about universities in the United State
 In addition to that, the University model has a many-to-many relationship with the Degrees model as a University can offer many degrees and a degree could be offered in many universities.  This is implemented using the DegreesUniversities model and these following line:
 
 ```
-    degrees = relationship("DegreesUniversities", back_populates="university")
+degrees = relationship("DegreesUniversities", back_populates="university")
 ```
 This line creates a degrees field in the University model that is connected to the DegreesUniversities Model.
 
 This model also has a many-to-one relationship with the State model as many universities can belong to one state. This is implemented by adding a state id field in the university model using:
 
 ```
-    state_id = Column(Integer, ForeignKey('state.id'))
+state_id = Column(Integer, ForeignKey('state.id'))
 ```
 
 
@@ -28,7 +28,7 @@ The State model includes information about the different US states. More specifi
 States have a one-to-many relationship with universities as each state usually has many universities that is implemented by:
 
 ```
-    universities = relationship('University', backref='state')
+universities = relationship('University', backref='state')
 ```
 This line adds a universities field to the State model to store University entries.
 
@@ -40,7 +40,7 @@ The Degree model contains information about the different degrees offered by the
 The many-to-many relationship is implemented by using the DegreeUniversities model and storing entries of that model in the Degree model in a variable called universities:
 
 ```
-    universities = relationship("DegreesUniversities", back_populates="degree")
+universities = relationship("DegreesUniversities", back_populates="degree")
 ```
 
 ## DegreeUniversities:
@@ -49,7 +49,7 @@ The DegreeUniversities model is used to create the many-to-many relationship bet
 
 The important part of this model are these two lines:
 ```
-    degree = relationship("Degree", back_populates = "universities")
-    university = relationship("University", back_populates = "degrees")
+degree = relationship("Degree", back_populates = "universities")
+university = relationship("University", back_populates = "degrees")
 ```
 This is creating a degree field in the DegreeUniversities model that back populates the universities field that we made in the Degree Model. The university field in this model back populates the degrees field that we made in the University model.
