@@ -54,7 +54,7 @@ university = relationship("University", back_populates = "degrees")
 ```
 This is creating a degree field in the DegreeUniversities model that back populates the universities field that we made in the Degree Model. The university field in this model back populates the degrees field that we made in the University model.
 
-#Database
+# Database
 
 For our database we use a Postgres database. This database is open-source and useful for many types of applications. We access the database through various tools such as python, pgadmin, and the psql CLI. 
 
