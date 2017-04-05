@@ -2,7 +2,22 @@ On the backend, CollegeDB uses Flask, a python based web framework. It also uses
 
 # app/app.py
 
-This file starts the CollegeDB web application and currently has  a function to route “/“ to our index.html page making sure that the visitors of collegedb.me are
+This file starts with the creation of the Postgres SQLAlchemy database. There are different routes described in app.py which lets you view the information of all the data of each of the universities, states and degrees. The base route for displaying the index page described as:
+
+    @app.route('/')
+
+This will display the index.html at the beginning.
+
+Also, each of the 3 pillars, University, State, and Degree each have their own routes which is called by the API that will display all the respective universities, states and degrees depending which route is called. An example of how the route for universities is described as is:
+
+    @app.route('/api/universities',methods=['GET']) 
+
+In addition to being able to display all of one pillar, app.py also has methods that lets you access the information of only one item of a specific pillar based on its id. For example, instead of finding all the states through the API, you can view the information of one state based on its id. The way of viewing the data of a single state for example would be through the routing method:
+
+    @app.route('/api/states/<int:id>',methods=['GET'])
+
+The <int:id> is the specific id of the state so you can view the data of a state with the id of 14 in replacing that part with '14'.
+
 
 # app/models.py
 
