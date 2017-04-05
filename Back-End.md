@@ -25,7 +25,13 @@ This file contains the Models that are going to be used in the SQLAlchemy databa
 
 # app/tests.py
 
-The last file we have on the back end is tests.py which contains unit tests used to test the models discussed earlier. The file contains several tests averaging 3 tests per model. To tests the database, we first create an engine then save a call to create a session using the engine we just created.
+The last file we have on the back end is tests.py which contains unit tests used to test the models discussed earlier. The file contains several tests averaging 3 tests per model. To tests the database, we first create an engine then save a call to create a session using the engine we just created. When running tests we actually use a separate database that is different from our main database. This way our functionality is tested but data in the main database will not be overwritten or deleted if and when tests fail. Overall this design choice keeps our main database separate from the test database while still allowing us to test the database. Each time the tests are run the database tables are recreated. We create a separate engine and session like this:
+
+```python
+self.engine = create_engine("postgresql://" + test_db_config['user'] + ":" + test_db_config['pass'] + "@" + test_db_config['host'] + "/" + test_db_config['db_name'])
+        self.sess = sessionmaker(bind = self.engine)
+db.metadata.create_all(self.engine)
+```
 
 Each test follows a pattern of initializing the session, making a query call, testing the result of the query, and then deleting the initialized information that we added. This pattern looks like this:
 
