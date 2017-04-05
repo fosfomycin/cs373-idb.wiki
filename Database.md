@@ -1,6 +1,6 @@
 # Models in Databases
 
-Our website utilizes a database that utilizes 4 models: University, State, Degree and DegreeUniversities
+Our website uses a database that utilizes 4 models that are linked to each other in various ways as described below: University, State, Degree and DegreeUniversities
 
 ## University:
 
