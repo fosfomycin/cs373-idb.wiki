@@ -10,6 +10,8 @@
 
 [[Database]]
 
+[[Search Capability]]
+
 [[Embedded Media]]
 
 [[Hosting]]
