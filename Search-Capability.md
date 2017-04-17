@@ -3,7 +3,6 @@
 For the search feature we make a call to the API for our search query. Using the search query as the input, we split the query into multiple words if there is more than one word in the query. We then create a loop, shown below that first find combinations of words, starting with going through all the words at once to just searching with only one of the words. 
   
     query_params = request.args.to_dict()
-    print(query_params['query'])
     words = query_params['query'].split()
     combos = []
     for i in range(len(words), 0, -1):
