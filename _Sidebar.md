@@ -18,4 +18,6 @@
 
 [[PostgreSQL Server]]
 
+[[Use of SmashDb API]]
+
 [[User Stories]]
