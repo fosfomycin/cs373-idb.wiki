@@ -44,7 +44,7 @@ Estimation: 2.5
 Actual: 1.5
 On our about page, towards the bottom, we included the links for all the Tools, Data, and Project Links. 
 
-"I'm not too good with geography. Can you include which states belong to each reason?"  
+"I'm not too good with geography. Can you include which states belong to each region?"  
 Estimation: 2   
 Actual: 1.5
 In our States table, we included a Regions column to indicate which region each state belongs to.
