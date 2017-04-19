@@ -23,3 +23,28 @@ You can now go onto our Universities table and sort by Student Size to see which
 Estimation: 2   
 Actual: 2  
 We have linked the respective colleges' websites to each college. This way, if a user has more specific things they want to look for about a college, they can research on their own and have confidence that they are getting legit information.
+
+"Can I see some statistics about the average cost of a public college in all these states?"   
+Estimation: 1.5   
+Actual: 2  
+In the States table, you can now sort through which states average the highest and lowest public college costs.
+
+"Can I see some statistics about the average cost of a private college in all these states?"   
+Estimation: 1.5   
+Actual: 2  
+In the States table, you can now sort through which states average the highest and lowest private college costs.
+
+"Is your site reliable? Can I see your unit tests?"  
+Estimation: 3   
+Actual: 3.5
+On our about page, at the very bottom, there is now a button to run our unit tests. The unit tests tests our backend functionalities. 
+
+"Your website looks cool! What are all the tools y'all used?"  
+Estimation: 2.5   
+Actual: 1.5
+On our about page, towards the bottom, we included the links for all the Tools, Data, and Project Links. 
+
+"I'm not too good with geography. Can you include which states belong to each reason?"  
+Estimation: 2   
+Actual: 1.5
+In our States table, we included a Regions column to indicate which region each state belongs to.
