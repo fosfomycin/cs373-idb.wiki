@@ -8,3 +8,18 @@ This story has made us realize that we would like to have function to sort throu
 Estimation: 3   
 Actual: 3   
 For this situation, we included all the majors that each college offers in their specific college page. You have to click on their name when searching up a specific college and it will take you to a page with a whole lot of information pertaining to that college.
+
+*"As a college student, I want to see all the majors offered by my school."*   
+Estimation: 3.5   
+Actual: 3   
+We made a list of all the majors in our webpage that represents each specific university. We also added a function that has a button "show more" because some of the universities offers so many majors. 
+
+*"Is there a way to see which colleges have the largest attendance population?"*   
+Estimation: 2   
+Actual: 2.5   
+You can now go onto our Universities table and sort by Student Size to see which schools have the largest/smallest student size population.
+
+"I want to know if a college is legit. Is there a way you can link the corresponding college to their respective website so I can research myself."   
+Estimation: 2   
+Actual: 2  
+We have linked the respective colleges' websites to each college. This way, if a user has more specific things they want to look for about a college, they can research on their own and have confidence that they are getting legit information.
