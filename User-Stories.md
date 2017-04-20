@@ -1,3 +1,4 @@
+![Test](http://i.imgur.com/OeAtSpx.png)
 
 *"As a curious high school student, I want to see which school would be the cheapest in the US."*   
 Estimation: 2   
